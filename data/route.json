@@ -1,0 +1,1024 @@
+{
+  "routes": [
+    {
+      "weight_name": "pedestrian",
+      "weight": 1773.045,
+      "duration": 1662.31,
+      "distance": 2445.695,
+      "legs": [
+        {
+          "via_waypoints": [],
+          "annotation": {
+            "distance": [
+              20,
+              107.9,
+              56.7,
+              141.2,
+              93.2,
+              89,
+              50.8,
+              78.3,
+              15.8,
+              12.4,
+              102.1,
+              118,
+              47,
+              29.9,
+              28.4,
+              24.4,
+              11.7,
+              13.5,
+              26.6,
+              33,
+              16.2,
+              25.7,
+              31.6,
+              19.8,
+              14.9,
+              15.7,
+              10.9,
+              1.9,
+              17.1,
+              12.9,
+              26,
+              178.9,
+              3.5,
+              3.4,
+              3.4,
+              3.5,
+              3.6,
+              3.2,
+              3.2,
+              1.4,
+              9.8,
+              26.5,
+              28.3,
+              24.5,
+              73.5,
+              16.4,
+              6,
+              7.1,
+              2.3,
+              1.9,
+              4.1,
+              2.9,
+              1.3,
+              13.2,
+              6.8,
+              12,
+              26.8,
+              32.3,
+              50.7,
+              71.2,
+              9.2,
+              24.5,
+              12.8,
+              22.8,
+              31.8,
+              35.8,
+              171.4,
+              18.9,
+              7.3,
+              85.9,
+              3.7,
+              4.1,
+              30.6,
+              6.2,
+              45.9,
+              20.5
+            ],
+            "duration": [
+              12.684,
+              68.395,
+              35.9,
+              105.444,
+              69.572,
+              44.48,
+              30.41,
+              44.107,
+              12.18,
+              8.664,
+              71.904,
+              70.673,
+              38.03,
+              21.046,
+              20.009,
+              17.207,
+              8.264,
+              9.508,
+              17.825,
+              24.232,
+              11.446,
+              18.109,
+              24.542,
+              14.782,
+              11.141,
+              11.733,
+              8.146,
+              1.407,
+              12.754,
+              9.619,
+              19.433,
+              125.998,
+              2.189,
+              2.162,
+              2.176,
+              2.714,
+              2.855,
+              2.526,
+              2.49,
+              1.007,
+              6.249,
+              16.77,
+              17.904,
+              15.558,
+              46.586,
+              10.421,
+              3.776,
+              4.473,
+              1.645,
+              1.31,
+              2.911,
+              2.048,
+              0.95,
+              9.255,
+              4.787,
+              8.43,
+              18.906,
+              22.725,
+              35.748,
+              50.135,
+              6.451,
+              20.253,
+              8.992,
+              16.087,
+              22.423,
+              25.199,
+              120.721,
+              9.441,
+              3.659,
+              60.428,
+              2.665,
+              2.872,
+              21.503,
+              4.383,
+              25.865,
+              12.997
+            ]
+          },
+          "admins": [{"iso_3166_1_alpha3": "MAR", "iso_3166_1": "MA"}],
+          "weight": 1773.045,
+          "duration": 1662.31,
+          "steps": [
+            {
+              "intersections": [
+                {
+                  "entry": [true],
+                  "bearings": [313],
+                  "duration": 116.966,
+                  "mapbox_streets_v8": {"class": "tertiary"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 0,
+                  "weight": 116.966,
+                  "geometry_index": 0,
+                  "location": [-5.005757, 33.994293]
+                },
+                {
+                  "entry": [true, false, true],
+                  "in": 1,
+                  "bearings": [42, 134, 313],
+                  "duration": 175.015,
+                  "mapbox_streets_v8": {"class": "tertiary"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 2,
+                  "weight": 175.015,
+                  "geometry_index": 3,
+                  "location": [-5.007204, 33.995438]
+                },
+                {
+                  "bearings": [1, 133, 314],
+                  "entry": [true, false, true],
+                  "in": 1,
+                  "mapbox_streets_v8": {"class": "tertiary"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 2,
+                  "geometry_index": 5,
+                  "location": [-5.009051, 33.996884]
+                }
+              ],
+              "maneuver": {
+                "type": "depart",
+                "instruction": "Walk northwest.",
+                "bearing_after": 313,
+                "bearing_before": 0,
+                "location": [-5.005757, 33.994293]
+              },
+              "name": "",
+              "duration": 336.461,
+              "distance": 507.98,
+              "driving_side": "right",
+              "weight": 358.701,
+              "mode": "walking",
+              "geometry": {
+                "coordinates": [
+                  [-5.005757, 33.994293],
+                  [-5.005917, 33.994415],
+                  [-5.006762, 33.995085],
+                  [-5.007204, 33.995438],
+                  [-5.008317, 33.996309],
+                  [-5.009051, 33.996884],
+                  [-5.009741, 33.997442]
+                ],
+                "type": "LineString"
+              }
+            },
+            {
+              "intersections": [
+                {
+                  "entry": [true, false, true, true],
+                  "in": 1,
+                  "bearings": [2, 134, 184, 313],
+                  "duration": 30.41,
+                  "mapbox_streets_v8": {"class": "street"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 0,
+                  "weight": 31.93,
+                  "geometry_index": 6,
+                  "location": [-5.009741, 33.997442]
+                },
+                {
+                  "entry": [true, true, false],
+                  "in": 2,
+                  "bearings": [2, 90, 182],
+                  "duration": 44.107,
+                  "mapbox_streets_v8": {"class": "street"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 0,
+                  "weight": 48.517,
+                  "geometry_index": 7,
+                  "location": [-5.009719, 33.997898]
+                },
+                {
+                  "entry": [true, false, true, true],
+                  "in": 1,
+                  "bearings": [51, 182, 237, 355],
+                  "duration": 92.748,
+                  "turn_weight": 1,
+                  "turn_duration": 1,
+                  "mapbox_streets_v8": {"class": "street"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 3,
+                  "weight": 92.748,
+                  "geometry_index": 8,
+                  "location": [-5.009695, 33.998601]
+                },
+                {
+                  "entry": [true, false, true],
+                  "in": 1,
+                  "bearings": [73, 163, 344],
+                  "duration": 70.673,
+                  "mapbox_streets_v8": {"class": "street"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 2,
+                  "weight": 74.206,
+                  "geometry_index": 11,
+                  "location": [-5.010053, 33.99973]
+                },
+                {
+                  "bearings": [69, 164, 263, 335],
+                  "entry": [true, false, true, true],
+                  "in": 1,
+                  "turn_weight": 1,
+                  "turn_duration": 1,
+                  "mapbox_streets_v8": {"class": "street"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 3,
+                  "geometry_index": 12,
+                  "location": [-5.010416, 34.000747]
+                }
+              ],
+              "maneuver": {
+                "type": "turn",
+                "instruction": "Turn right.",
+                "modifier": "right",
+                "bearing_after": 2,
+                "bearing_before": 314,
+                "location": [-5.009741, 33.997442]
+              },
+              "name": "",
+              "duration": 275.967,
+              "distance": 424.387,
+              "driving_side": "right",
+              "weight": 287.283,
+              "mode": "walking",
+              "geometry": {
+                "coordinates": [
+                  [-5.009741, 33.997442],
+                  [-5.009719, 33.997898],
+                  [-5.009695, 33.998601],
+                  [-5.009711, 33.998743],
+                  [-5.009733, 33.998852],
+                  [-5.010053, 33.99973],
+                  [-5.010416, 34.000747],
+                  [-5.010629, 34.00113]
+                ],
+                "type": "LineString"
+              }
+            },
+            {
+              "intersections": [
+                {
+                  "entry": [true, false, true],
+                  "in": 1,
+                  "bearings": [68, 155, 356],
+                  "duration": 76.034,
+                  "mapbox_streets_v8": {"class": "street"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 0,
+                  "weight": 76.034,
+                  "geometry_index": 13,
+                  "location": [-5.010629, 34.00113]
+                },
+                {
+                  "entry": [true, true, false, true],
+                  "in": 2,
+                  "bearings": [23, 108, 214, 287],
+                  "duration": 17.825,
+                  "turn_weight": 1,
+                  "turn_duration": 1,
+                  "mapbox_streets_v8": {"class": "street"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 0,
+                  "weight": 17.825,
+                  "geometry_index": 18,
+                  "location": [-5.009727, 34.001708]
+                },
+                {
+                  "entry": [true, true, false, true],
+                  "in": 2,
+                  "bearings": [5, 101, 203, 289],
+                  "duration": 53.786,
+                  "turn_weight": 1,
+                  "turn_duration": 1,
+                  "mapbox_streets_v8": {"class": "street"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 0,
+                  "weight": 53.786,
+                  "geometry_index": 19,
+                  "location": [-5.009616, 34.001928]
+                },
+                {
+                  "bearings": [90, 164, 270, 332],
+                  "entry": [true, false, true, true],
+                  "in": 1,
+                  "turn_weight": 1,
+                  "turn_duration": 1,
+                  "mapbox_streets_v8": {"class": "street"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 3,
+                  "geometry_index": 22,
+                  "location": [-5.00966, 34.002591]
+                }
+              ],
+              "maneuver": {
+                "type": "turn",
+                "instruction": "Turn right.",
+                "modifier": "right",
+                "bearing_after": 68,
+                "bearing_before": 335,
+                "location": [-5.010629, 34.00113]
+              },
+              "name": "",
+              "duration": 241.768,
+              "distance": 334.22,
+              "driving_side": "right",
+              "weight": 241.768,
+              "mode": "walking",
+              "geometry": {
+                "coordinates": [
+                  [-5.010629, 34.00113],
+                  [-5.010328, 34.001229],
+                  [-5.010069, 34.001367],
+                  [-5.009878, 34.001519],
+                  [-5.009808, 34.001607],
+                  [-5.009727, 34.001708],
+                  [-5.009616, 34.001928],
+                  [-5.009582, 34.002223],
+                  [-5.009583, 34.002369],
+                  [-5.00966, 34.002591],
+                  [-5.009823, 34.00284],
+                  [-5.009972, 34.002968],
+                  [-5.010099, 34.003051],
+                  [-5.010235, 34.003136],
+                  [-5.010305, 34.003215],
+                  [-5.010323, 34.003223],
+                  [-5.0105, 34.003268],
+                  [-5.010639, 34.003279]
+                ],
+                "type": "LineString"
+              }
+            },
+            {
+              "intersections": [
+                {
+                  "entry": [true, false, true],
+                  "in": 1,
+                  "bearings": [9, 97, 189],
+                  "duration": 19.433,
+                  "turn_weight": 5,
+                  "mapbox_streets_v8": {"class": "secondary"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 0,
+                  "weight": 24.433,
+                  "geometry_index": 30,
+                  "location": [-5.010639, 34.003279]
+                },
+                {
+                  "bearings": [9, 68, 189],
+                  "entry": [true, true, false],
+                  "in": 2,
+                  "mapbox_streets_v8": {"class": "secondary"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 0,
+                  "geometry_index": 31,
+                  "location": [-5.010595, 34.00351]
+                }
+              ],
+              "maneuver": {
+                "type": "end of road",
+                "instruction": "Turn right onto Route Aïn Chkef طريق عين شقف.",
+                "modifier": "right",
+                "bearing_after": 9,
+                "bearing_before": 277,
+                "location": [-5.010639, 34.003279]
+              },
+              "name": "Route Aïn Chkef طريق عين شقف",
+              "duration": 145.431,
+              "distance": 204.95,
+              "driving_side": "right",
+              "weight": 150.431,
+              "mode": "walking",
+              "geometry": {
+                "coordinates": [
+                  [-5.010639, 34.003279],
+                  [-5.010595, 34.00351],
+                  [-5.010296, 34.005098]
+                ],
+                "type": "LineString"
+              }
+            },
+            {
+              "intersections": [
+                {
+                  "bearings": [51, 189, 286],
+                  "entry": [true, false, true],
+                  "in": 1,
+                  "turn_weight": 5,
+                  "mapbox_streets_v8": {"class": "secondary"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 0,
+                  "geometry_index": 32,
+                  "location": [-5.010296, 34.005098]
+                }
+              ],
+              "maneuver": {
+                "type": "turn",
+                "instruction": "Bear right.",
+                "modifier": "slight right",
+                "bearing_after": 51,
+                "bearing_before": 9,
+                "location": [-5.010296, 34.005098]
+              },
+              "name": "",
+              "duration": 6.527,
+              "distance": 10.298,
+              "driving_side": "right",
+              "weight": 18.054,
+              "mode": "walking",
+              "geometry": {
+                "coordinates": [
+                  [-5.010296, 34.005098],
+                  [-5.010261, 34.005109],
+                  [-5.010232, 34.005128],
+                  [-5.010212, 34.005154]
+                ],
+                "type": "LineString"
+              }
+            },
+            {
+              "intersections": [
+                {
+                  "entry": [true, false, true],
+                  "in": 1,
+                  "bearings": [75, 231, 346],
+                  "duration": 10.587,
+                  "mapbox_streets_v8": {"class": "secondary"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 2,
+                  "weight": 22.232,
+                  "geometry_index": 35,
+                  "location": [-5.010212, 34.005154]
+                },
+                {
+                  "bearings": [75, 166, 303],
+                  "entry": [true, false, true],
+                  "in": 1,
+                  "mapbox_streets_v8": {"class": "secondary"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 2,
+                  "geometry_index": 39,
+                  "location": [-5.010245, 34.005264]
+                }
+              ],
+              "maneuver": {
+                "type": "turn",
+                "instruction": "Turn left.",
+                "modifier": "left",
+                "bearing_after": 346,
+                "bearing_before": 51,
+                "location": [-5.010212, 34.005154]
+              },
+              "name": "",
+              "duration": 11.594,
+              "distance": 14.853,
+              "driving_side": "right",
+              "weight": 24.247,
+              "mode": "walking",
+              "geometry": {
+                "coordinates": [
+                  [-5.010212, 34.005154],
+                  [-5.010203, 34.005184],
+                  [-5.01021, 34.005216],
+                  [-5.010222, 34.005243],
+                  [-5.010245, 34.005264],
+                  [-5.010258, 34.005271]
+                ],
+                "type": "LineString"
+              }
+            },
+            {
+              "intersections": [
+                {
+                  "bearings": [10, 123, 277],
+                  "entry": [true, false, true],
+                  "in": 1,
+                  "turn_weight": 5,
+                  "mapbox_streets_v8": {"class": "secondary"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 0,
+                  "geometry_index": 40,
+                  "location": [-5.010258, 34.005271]
+                }
+              ],
+              "maneuver": {
+                "type": "turn",
+                "instruction": "Turn right onto Route Aïn Chkef طريق عين شقف.",
+                "modifier": "right",
+                "bearing_after": 10,
+                "bearing_before": 303,
+                "location": [-5.010258, 34.005271]
+              },
+              "name": "Route Aïn Chkef طريق عين شقف",
+              "duration": 121.738,
+              "distance": 192.075,
+              "driving_side": "right",
+              "weight": 126.738,
+              "mode": "walking",
+              "geometry": {
+                "coordinates": [
+                  [-5.010258, 34.005271],
+                  [-5.010238, 34.005358],
+                  [-5.010195, 34.005593],
+                  [-5.01015, 34.005844],
+                  [-5.01011, 34.006062],
+                  [-5.009992, 34.006715],
+                  [-5.009965, 34.006861],
+                  [-5.009956, 34.006914],
+                  [-5.009928, 34.006973]
+                ],
+                "type": "LineString"
+              }
+            },
+            {
+              "intersections": [
+                {
+                  "entry": [true, false, true],
+                  "in": 1,
+                  "bearings": [31, 193, 239],
+                  "duration": 1.645,
+                  "turn_weight": 5,
+                  "mapbox_streets_v8": {"class": "secondary"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 0,
+                  "weight": 8.289,
+                  "geometry_index": 48,
+                  "location": [-5.009928, 34.006973]
+                },
+                {
+                  "entry": [true, true, false],
+                  "in": 2,
+                  "bearings": [12, 87, 211],
+                  "duration": 6.269,
+                  "mapbox_streets_v8": {"class": "secondary"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 0,
+                  "weight": 12.537,
+                  "geometry_index": 49,
+                  "location": [-5.009915, 34.006991]
+                },
+                {
+                  "bearings": [84, 192, 352],
+                  "entry": [true, false, true],
+                  "in": 1,
+                  "mapbox_streets_v8": {"class": "secondary"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 2,
+                  "geometry_index": 52,
+                  "location": [-5.009896, 34.007067]
+                }
+              ],
+              "maneuver": {
+                "type": "turn",
+                "instruction": "Bear right.",
+                "modifier": "slight right",
+                "bearing_after": 31,
+                "bearing_before": 13,
+                "location": [-5.009928, 34.006973]
+              },
+              "name": "",
+              "duration": 8.863,
+              "distance": 12.585,
+              "driving_side": "right",
+              "weight": 22.726,
+              "mode": "walking",
+              "geometry": {
+                "coordinates": [
+                  [-5.009928, 34.006973],
+                  [-5.009915, 34.006991],
+                  [-5.009904, 34.007005],
+                  [-5.009893, 34.007041],
+                  [-5.009896, 34.007067],
+                  [-5.009898, 34.007079]
+                ],
+                "type": "LineString"
+              }
+            },
+            {
+              "intersections": [
+                {
+                  "entry": [true, false, true],
+                  "in": 1,
+                  "bearings": [15, 172, 298],
+                  "duration": 99.852,
+                  "turn_weight": 5,
+                  "mapbox_streets_v8": {"class": "secondary"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 0,
+                  "weight": 104.852,
+                  "geometry_index": 53,
+                  "location": [-5.009898, 34.007079]
+                },
+                {
+                  "bearings": [9, 92, 189],
+                  "entry": [true, true, false],
+                  "in": 2,
+                  "mapbox_streets_v8": {"class": "secondary"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 0,
+                  "geometry_index": 59,
+                  "location": [-5.009616, 34.00833]
+                }
+              ],
+              "maneuver": {
+                "type": "fork",
+                "instruction": "Keep right to take Route Aïn Chkef طريق عين شقف.",
+                "modifier": "slight right",
+                "bearing_after": 15,
+                "bearing_before": 352,
+                "location": [-5.009898, 34.007079]
+              },
+              "name": "Route Aïn Chkef طريق عين شقف",
+              "duration": 149.987,
+              "distance": 212.981,
+              "driving_side": "right",
+              "weight": 154.987,
+              "mode": "walking",
+              "geometry": {
+                "coordinates": [
+                  [-5.009898, 34.007079],
+                  [-5.009861, 34.007193],
+                  [-5.009842, 34.007252],
+                  [-5.009809, 34.007356],
+                  [-5.009762, 34.007594],
+                  [-5.009705, 34.00788],
+                  [-5.009616, 34.00833],
+                  [-5.009498, 34.008962]
+                ],
+                "type": "LineString"
+              }
+            },
+            {
+              "intersections": [
+                {
+                  "entry": [true, false, true],
+                  "in": 1,
+                  "bearings": [13, 189, 274],
+                  "duration": 6.451,
+                  "turn_weight": 5,
+                  "mapbox_streets_v8": {"class": "street"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 2,
+                  "weight": 11.451,
+                  "geometry_index": 60,
+                  "location": [-5.009498, 34.008962]
+                },
+                {
+                  "entry": [true, false, true, true, true],
+                  "in": 1,
+                  "bearings": [10, 94, 190, 251, 317],
+                  "duration": 213.674,
+                  "turn_weight": 3,
+                  "turn_duration": 3,
+                  "mapbox_streets_v8": {"class": "street"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 4,
+                  "weight": 213.674,
+                  "geometry_index": 61,
+                  "location": [-5.009597, 34.008968]
+                },
+                {
+                  "bearings": [142, 234, 321],
+                  "entry": [false, true, true],
+                  "in": 0,
+                  "mapbox_streets_v8": {"class": "street"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 2,
+                  "geometry_index": 67,
+                  "location": [-5.011536, 34.011118]
+                }
+              ],
+              "maneuver": {
+                "type": "turn",
+                "instruction": "Turn left.",
+                "modifier": "left",
+                "bearing_after": 317,
+                "bearing_before": 9,
+                "location": [-5.009498, 34.008962]
+              },
+              "name": "",
+              "duration": 233.225,
+              "distance": 334.518,
+              "driving_side": "right",
+              "weight": 244.776,
+              "mode": "walking",
+              "geometry": {
+                "coordinates": [
+                  [-5.009498, 34.008962],
+                  [-5.009597, 34.008968],
+                  [-5.009778, 34.009129],
+                  [-5.009859, 34.009222],
+                  [-5.009994, 34.009394],
+                  [-5.010176, 34.009637],
+                  [-5.010404, 34.009897],
+                  [-5.011536, 34.011118],
+                  [-5.011666, 34.011249],
+                  [-5.011726, 34.011292]
+                ],
+                "type": "LineString"
+              }
+            },
+            {
+              "intersections": [
+                {
+                  "entry": [true, false, true],
+                  "in": 1,
+                  "bearings": [18, 136, 306],
+                  "duration": 87.468,
+                  "mapbox_streets_v8": {"class": "street"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 0,
+                  "weight": 87.468,
+                  "geometry_index": 69,
+                  "location": [-5.011726, 34.011292]
+                },
+                {
+                  "entry": [false, true, true],
+                  "in": 0,
+                  "bearings": [108, 189, 293],
+                  "duration": 4.383,
+                  "turn_weight": 5,
+                  "mapbox_streets_v8": {"class": "street"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 2,
+                  "weight": 9.383,
+                  "geometry_index": 73,
+                  "location": [-5.011784, 34.012173]
+                },
+                {
+                  "entry": [false, true],
+                  "in": 0,
+                  "bearings": [113, 290],
+                  "duration": 25.865,
+                  "turn_weight": 5,
+                  "mapbox_streets_v8": {"class": "street"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 1,
+                  "weight": 33.452,
+                  "geometry_index": 74,
+                  "location": [-5.011846, 34.012195]
+                },
+                {
+                  "bearings": [110, 196, 288],
+                  "entry": [false, true, true],
+                  "in": 0,
+                  "mapbox_streets_v8": {"class": "street"},
+                  "is_urban": true,
+                  "admin_index": 0,
+                  "out": 2,
+                  "geometry_index": 75,
+                  "location": [-5.012314, 34.012335]
+                }
+              ],
+              "maneuver": {
+                "type": "turn",
+                "instruction": "Turn right onto Rue 4 زنقة/زنقة 4.",
+                "modifier": "right",
+                "bearing_after": 18,
+                "bearing_before": 316,
+                "location": [-5.011726, 34.011292]
+              },
+              "name": "Rue 4 زنقة; زنقة 4",
+              "duration": 130.749,
+              "distance": 196.846,
+              "driving_side": "right",
+              "weight": 143.335,
+              "mode": "walking",
+              "geometry": {
+                "coordinates": [
+                  [-5.011726, 34.011292],
+                  [-5.011442, 34.012026],
+                  [-5.011442, 34.01206],
+                  [-5.011469, 34.012089],
+                  [-5.011784, 34.012173],
+                  [-5.011846, 34.012195],
+                  [-5.012314, 34.012335],
+                  [-5.012525, 34.012393]
+                ],
+                "type": "LineString"
+              }
+            },
+            {
+              "intersections": [
+                {
+                  "bearings": [108],
+                  "entry": [true],
+                  "in": 0,
+                  "admin_index": 0,
+                  "geometry_index": 76,
+                  "location": [-5.012525, 34.012393]
+                }
+              ],
+              "maneuver": {
+                "type": "arrive",
+                "instruction": "Your destination is on the left.",
+                "modifier": "left",
+                "bearing_after": 0,
+                "bearing_before": 288,
+                "location": [-5.012525, 34.012393]
+              },
+              "name": "Rue 4 زنقة; زنقة 4",
+              "duration": 0,
+              "distance": 0,
+              "driving_side": "right",
+              "weight": 0,
+              "mode": "walking",
+              "geometry": {
+                "coordinates": [[-5.012525, 34.012393], [-5.012525, 34.012393]],
+                "type": "LineString"
+              }
+            }
+          ],
+          "distance": 2445.695,
+          "summary": "Route Aïn Chkef طريق عين شقف, Rue 4 زنقة"
+        }
+      ],
+      "geometry": {
+        "coordinates": [
+          [-5.005757, 33.994293],
+          [-5.005917, 33.994415],
+          [-5.006762, 33.995085],
+          [-5.007204, 33.995438],
+          [-5.008317, 33.996309],
+          [-5.009051, 33.996884],
+          [-5.009741, 33.997442],
+          [-5.009719, 33.997898],
+          [-5.009695, 33.998601],
+          [-5.009711, 33.998743],
+          [-5.009733, 33.998852],
+          [-5.010053, 33.99973],
+          [-5.010416, 34.000747],
+          [-5.010629, 34.00113],
+          [-5.010328, 34.001229],
+          [-5.010069, 34.001367],
+          [-5.009878, 34.001519],
+          [-5.009808, 34.001607],
+          [-5.009727, 34.001708],
+          [-5.009616, 34.001928],
+          [-5.009582, 34.002223],
+          [-5.009583, 34.002369],
+          [-5.00966, 34.002591],
+          [-5.009823, 34.00284],
+          [-5.009972, 34.002968],
+          [-5.010099, 34.003051],
+          [-5.010235, 34.003136],
+          [-5.010305, 34.003215],
+          [-5.010323, 34.003223],
+          [-5.0105, 34.003268],
+          [-5.010639, 34.003279],
+          [-5.010595, 34.00351],
+          [-5.010296, 34.005098],
+          [-5.010261, 34.005109],
+          [-5.010232, 34.005128],
+          [-5.010212, 34.005154],
+          [-5.010203, 34.005184],
+          [-5.01021, 34.005216],
+          [-5.010222, 34.005243],
+          [-5.010245, 34.005264],
+          [-5.010258, 34.005271],
+          [-5.010238, 34.005358],
+          [-5.010195, 34.005593],
+          [-5.01015, 34.005844],
+          [-5.01011, 34.006062],
+          [-5.009992, 34.006715],
+          [-5.009965, 34.006861],
+          [-5.009956, 34.006914],
+          [-5.009928, 34.006973],
+          [-5.009915, 34.006991],
+          [-5.009904, 34.007005],
+          [-5.009893, 34.007041],
+          [-5.009896, 34.007067],
+          [-5.009898, 34.007079],
+          [-5.009861, 34.007193],
+          [-5.009842, 34.007252],
+          [-5.009809, 34.007356],
+          [-5.009762, 34.007594],
+          [-5.009705, 34.00788],
+          [-5.009616, 34.00833],
+          [-5.009498, 34.008962],
+          [-5.009597, 34.008968],
+          [-5.009778, 34.009129],
+          [-5.009859, 34.009222],
+          [-5.009994, 34.009394],
+          [-5.010176, 34.009637],
+          [-5.010404, 34.009897],
+          [-5.011536, 34.011118],
+          [-5.011666, 34.011249],
+          [-5.011726, 34.011292],
+          [-5.011442, 34.012026],
+          [-5.011442, 34.01206],
+          [-5.011469, 34.012089],
+          [-5.011784, 34.012173],
+          [-5.011846, 34.012195],
+          [-5.012314, 34.012335],
+          [-5.012525, 34.012393]
+        ],
+        "type": "LineString"
+      }
+    }
+  ],
+  "waypoints": [
+    {"distance": 15.116, "name": "", "location": [-5.005757, 33.994293]},
+    {"distance": 2.394, "name": "", "location": [-5.012525, 34.012393]}
+  ],
+  "code": "Ok",
+  "uuid": "H85UCDyLbgtbWuH8qvrPziK441gHRNvM5FSGiCqcMyIROMd334dkgQ=="
+}

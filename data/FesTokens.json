@@ -1,0 +1,104 @@
+[
+  {
+    "id":1,
+    "name": "Café Clock",
+    "description": "Trendy café with rooftop views, camel burgers, and cultural events.",
+    "address": "7 Derb Magana, Fes El Bali",
+    "lat": 34.0615,
+    "lng": -4.9826,
+        "imageUrl": "https://lh3.googleusercontent.com/p/AF1QipOMj0RYDS6KWsYM7hGBc_bYMj3EcCTPozfRQw4t=s1360-w1360-h1020-rw",
+    "rating": "4.3"
+
+  },
+  {
+    "id": 2,
+    "name": "Dar Roumana",
+    "description": "Upscale restaurant in a riad offering Moroccan-French fusion cuisine.",
+    "address": "30 Derb el Amer, Zkak Roumane", 
+    "lat": 34.0654,
+    "lng": -4.9762,
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTftl1jBPKLo1W88A0zXSgOJpLeawQdpwWKbQ&s",
+    "rating": "4.5"
+  },
+  {
+    "id": 3,
+    "name": "Riad Fes",
+    "description": "Luxurious riad and hotel with panoramic views of the medina.",
+    "address": "5 Derb Ben Slimane, Zerbtana",
+    "lat": 34.0612,
+    "lng": -4.9830,
+   "imageUrl": "https://lh3.googleusercontent.com/p/AF1QipMNqPmKaD0lCujdn7es9VBQ81_jjvW1y8qdGz8j=w243-h174-n-k-no-nu",
+    "rating": "4.6"
+  },
+  {
+    "id": 4,
+    "name": "The Ruined Garden",
+    "description": "Hidden garden restaurant with Moroccan tapas and romantic ambiance.",
+    "address": "15 Derb Idrissy Sidi Ahmed Chaoui",
+    "lat": 34.0662,
+    "lng": -4.9785,
+    "imageUrl":"https://lh3.googleusercontent.com/p/AF1QipPEG0QalpI4HFTbOV49Q8T51y1lq452od1N4ct1=s1360-w1360-h1020-rw",
+    "rating": "4.2"
+  },
+  {
+    "id": 5,
+    "name": "Cinema Renaissance",
+    "description": "Renovated cinema with film screenings, events, and a lively café.",
+    "address": "Avenue Hassan II, Ville Nouvelle",
+    "lat": 34.0344,
+    "lng": -4.9999,
+       "imageUrl":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4VnFBRYL3GoGacCTMSmQbZTlo3RkHVyQDJw&s",
+    "rating": "4.0"
+  },
+  {
+    "id": 6,
+    "name": "Riad Laaroussa",
+    "description": "Charming riad with spa, hammam, and authentic Moroccan décor.",
+    "address": "3 Derb Bechara, Fes El Bali",
+    "lat": 34.0618,
+    "lng": -4.9812,
+  "imageUrl":"https://pix10.agoda.net/hotelImages/246798/0/f93c9c47553b5fc87b03bc21d419c321.jpg?ca=7&ce=1&s=414x232", 
+  "rating":"4.8"
+  },
+  {
+    "id": 7,
+    "name": "Café Batha",
+    "description": "Casual café near Batha Museum, great for mint tea and people-watching.",
+    "address": "Place Batha, Fes El Bali",
+    "lat": 34.0611,
+    "lng": -4.9838, 
+     "imageUrl":"https://lh3.googleusercontent.com/gps-cs-s/AC9h4nqOnUNsILp9yuq91ZiyDg7gMffizH9lPZxuElJv6lURellmwQCN3IxjsPw-nimNZYWM9DbwO6fVI_aaWh6XRSy9E3gGKhGjmTICUxTaIZHeicNKm-wrN9rNHY0Zz7IpQGgduPRfRA=s1360-w1360-h1020-rw",
+  "rating": "4.5"
+  },
+  {
+    "id": 8,
+    "name": "Jnan Sbil Gardens",
+    "description": "Public Andalusian-style gardens, perfect for walks and relaxation.",
+    "address": "Avenue Moulay Hassan",
+    "lat": 34.0602,
+    "lng": -4.9910,
+    "imageUrl":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKzwgSTxt6l9x5bAw_KLeLBeOGUvMA5C1TJg&s",
+    "rating": "3.6"
+  },
+  {
+    "id": 9,
+    "name": "Rooftop Garden Fes",
+    "description": "Rooftop lounge and restaurant offering panoramic views and cocktails.",
+    "address": "Rue Talaa Kebira",
+    "lat": 34.0639,
+    "lng": -4.9796,
+       "imageUrl":"https://lh3.googleusercontent.com/gps-cs-s/AC9h4npTTQxCoeLdo55eY9TnpXvoNVbj9hleNMmyV9ugrSe0I9X7a6aDDGYvIPgmxgt7gNHpgeQ9oF9HPLfeJ8Sj6vjxQTRDeqsI4BoOa8W3GSqVcBglGZ4I4x8_Us95fYBu5Tt4nSHkCA4AeaIU=s1360-w1360-h1020-rw",
+    "rating": "4.4"
+  },
+  {
+    "id": 10,
+    "name": "Maison Moi Anan",
+    "description": "Thai restaurant with an elegant, quiet setting and flavorful dishes.",
+    "address": "26 Derb Sidi Jabara",
+    "lat": 34.0635,
+    "lng": -4.9779,
+       "imageUrl":"https://lh3.googleusercontent.com/gps-cs-s/AC9h4npe694W4ndU-lWLVfF3c0TMmFgN_fW4con-sJEd5GP3sgsVYZRGNGl91Au5t1zfEaYgN15ApANdQ4_2r2JUn3pbH_FruAEk_Ku2I5mynxlHzcmAz-2mSGy6bfGLp0q8qdiIroCy=s1360-w1360-h1020-rw",
+    "rating": "4.7"
+  }
+
+]
